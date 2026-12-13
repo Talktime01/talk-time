@@ -4,3 +4,4 @@
 2026-11-22T12:41:38Z weekly update for 23 Nov 2026 done by hand (backup check): scheduled run did not publish
 2026-11-29T12:41:54Z weekly update for 30 Nov 2026 done by hand (backup check): scheduled run did not publish
 2026-12-06T12:41:39Z weekly update for 7 Dec 2026 done by hand (backup check): scheduled run did not publish
+2026-12-13T12:41:16Z weekly update for 14 Dec 2026 done by hand (backup check): scheduled run did not publish
